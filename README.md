@@ -47,4 +47,4 @@ Representative images from our dataset are presented below.
 - To access the dataset, visit [Unicamp-UAV](https://drive.google.com/drive/folders/1ZpdnmakLtd6gXynRRjebpSZ1rD3TfehJ?usp=sharing);
 - If you use our dataset in your work, please cite us:
 
-_SIMÕES, D. P.; OLIVEIRA, H. C.; PEREIRA, D. R. Unicamp-UAV: an open dataset for human detection in UAV imagery. ISPRS Journal of Photogrammetry and Remote Sensing. 2025. Submitted for publication._
+_SIMÕES, D. P.; OLIVEIRA, H. C. de; PEREIRA, D. R. Unicamp-UAV: An open dataset for human detection in UAV imagery. ISPRS Journal of Photogrammetry and Remote Sensing, v. 231, p. 119–136, 2026. ISSN 0924-2716. https://doi.org/10.1016/j.isprsjprs.2025.10.026_
